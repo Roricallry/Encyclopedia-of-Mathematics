@@ -11,14 +11,10 @@
             "id": "3b785139873d3909",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "test/hewi.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "hewi"
+              "title": "新标签页"
             }
           }
         ]
@@ -142,17 +138,26 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "test/hewi.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "hewi 的大纲"
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "974918d8ab91cb94",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -170,12 +175,54 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "3b785139873d3909",
+  "active": "974918d8ab91cb94",
   "lastOpenFiles": [
+    "创建链接.md",
+    "未命名.canvas",
     "欢迎.md",
     "test/hewi.md",
-    "test",
-    "未命名.canvas",
-    "创建链接.md"
+    "数学百科.md",
+    "应用密码学/images/b21e061166c4b8f950016e90182e5ee4_720.jpg",
+    "应用密码学/images/9ec0f2b210373665dbb27cb706679211.jpg",
+    "应用密码学/images",
+    "应用密码学/3. 消息认证码.md",
+    "应用密码学/4. 数字签名.md",
+    "应用密码学/2. 传统加密技术.md",
+    "应用密码学/1. 信息与网络空间安全概念.md",
+    "应用密码学",
+    "信息安全数学基础/扩展欧几里得算法.md",
+    "信息安全数学基础",
+    "线性代数/1. 行列式/images/Pasted image 20250622215757.png",
+    "线性代数/6. 二次型/6.2 正定二次型.md",
+    "线性代数/6. 二次型/6.1 二次型及其标准形.md",
+    "线性代数/4. 线性方程组/其他.md",
+    "线性代数/4. 线性方程组/4.2 非齐次线性方程组.md",
+    "线性代数/4. 线性方程组/4.1 齐次线性方程组.md",
+    "线性代数/5. 特征值和特征向量/补充.md",
+    "线性代数/5. 特征值和特征向量/5.3 实对称矩阵.md",
+    "线性代数/5. 特征值和特征向量/5.1 特征值、特征向量.md",
+    "线性代数/5. 特征值和特征向量/5.2 相似矩阵.md",
+    "线性代数/3. 向量/3.4 正交规范化、正交矩阵.md",
+    "线性代数/3. 向量/3.2 向量组的秩、矩阵的秩.md",
+    "线性代数/3. 向量/3.1 线性表出、线性相关.md",
+    "线性代数/2 矩阵/2.5 矩阵的行列式.md",
+    "线性代数/2 矩阵/2.3 初等变换、初等矩阵.md",
+    "线性代数/2 矩阵/补充.md",
+    "线性代数/2 矩阵/2.4 分块矩阵.md",
+    "线性代数/2 矩阵/2.2 伴随矩阵、可逆矩阵.md",
+    "线性代数/1. 行列式/images",
+    "线性代数/6. 二次型",
+    "线性代数/5. 特征值和特征向量",
+    "线性代数/4. 线性方程组",
+    "线性代数/3. 向量",
+    "线性代数/2 矩阵",
+    "线性代数/1. 行列式",
+    "离散数学/图论/images/Pasted image 20260409214032.png",
+    "高等数学/9. 重积分/images/9f9ecf30d216ab9b71aae2bfcbf2aae2.jpg",
+    "高等数学/9. 重积分/images/5d562a841ad791b9b172555278e36733.jpg",
+    "高等数学/8. 多元函数微分及应用/images/5e7eadae5556f5beb8ceec6497ac06e0.jpg",
+    "高等数学/7. 向量代数与空间解析几何/images/Pasted image 20250725105356.png",
+    "高等数学/7. 向量代数与空间解析几何/images/Pasted image 20250725105323.png",
+    "高等数学/7. 向量代数与空间解析几何/images/Pasted image 20250725105231.png"
   ]
 }
